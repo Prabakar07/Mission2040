@@ -1,0 +1,2 @@
+C:/Users/praba/AndroidStudioProjects/Current_Mission2040_Mahesh/Current_Mission2040/android/app/.cxx/Debug/4v1c6r4a/x86/CMakeFiles/edit_cache.dir
+C:/Users/praba/AndroidStudioProjects/Current_Mission2040_Mahesh/Current_Mission2040/android/app/.cxx/Debug/4v1c6r4a/x86/CMakeFiles/rebuild_cache.dir
